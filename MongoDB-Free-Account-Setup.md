@@ -10,5 +10,5 @@ Follow this guide to set up your MongoDB free account.
    This includes creating the first database user, which is different from your MongoDB Cloud user.
 7. The next screen is about network connections and should be self explanatory.
 8. You should see a Congratulations popup, which also says: You will now be able to connect to your database deployments.
-9. Once there, select to load sample datasets to your cluster. This step will take some time...
-   And, you're done for now!
+9. Connect to your database deployments and, once there, select **to load sample datasets** to your cluster. 
+   This step will take some time. When completed, you will have a few databases with sample documents.
