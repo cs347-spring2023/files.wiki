@@ -12,4 +12,3 @@ Follow this guide to set up your MongoDB free account.
 8. You should see a Congratulations popup, which also says: You will now be able to connect to your database deployments.
 9. Connect to your database deployments and, once there, select **to load sample datasets** to your cluster. 
    This step will take some time. When completed, you will have several sample databases with collections and documents in them.
-   Your Atlas dashboard Collections tab should like like this:
