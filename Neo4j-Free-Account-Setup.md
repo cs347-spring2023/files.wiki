@@ -9,7 +9,9 @@ Follow this guide to set up your neo4j free account.
    A 'Credentials for Instance01' popup will show. **Download the Credentials file** (see the button).
 6. On the next popup, click 'Get Started'.
    Proceed through the tabs:
-   Note the 'Quickstart Introductory Courses' shown; we recommend you watch at least the 'Neo4j Fundamentals' course.
-   They can be found at [https://graphacademy.neo4j.com/](https://graphacademy.neo4j.com/)
-   Next tab has info about the cloud console. Then, about Open Instance. Then, Manage Instance. And, finally, AuraDB Free FAQ.
+   a) Note the 'Quickstart Introductory Courses' shown. They can be found at [https://graphacademy.neo4j.com/](https://graphacademy.neo4j.com/). We recommend you watch at least the 'Neo4j Fundamentals' course.
+   b) The next tab has info about the cloud console. 
+   c) Then, about how to Open Instance.
+   d) Then, about how to Manage Instance.
+   e) Finally, the AuraDB Free FAQ.
 7. The next tab is about 'Import Your Data' - this topic takes us back to the project assignment.
