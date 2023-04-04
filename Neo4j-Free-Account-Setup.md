@@ -8,9 +8,9 @@ Follow this guide to set up your neo4j free account.
 5. Here, we ask that you choose the Free template named 'Movies' (click 'Create'). 
    A 'Credentials for Instance01' popup will show. **Download the Credentials file** (use the 'Download' button).
 6. There is a 'Get Started' button you can use to get the following tabs:
-   a) Note the 'Quickstart Introductory Courses' shown. They can be found at [https://graphacademy.neo4j.com/](https://graphacademy.neo4j.com/). We recommend you watch at least the 'Neo4j Fundamentals' course.
-   b) The next tab has info about the cloud console. 
-   c) Then, about how to Open Instance.
-   d) Then, about how to Manage Instance.
-   e) Finally, the AuraDB Free FAQ.
+*    a) Note the 'Quickstart Introductory Courses' shown. They can be found at [https://graphacademy.neo4j.com/](https://graphacademy.neo4j.com/). We recommend you watch at least the 'Neo4j Fundamentals' course.
+*    b) The next tab has info about the cloud console. 
+*    c) Then, about how to Open Instance.
+*    d) Then, about how to Manage Instance.
+*    e) Finally, the AuraDB Free FAQ.
 7. After this is done, you can go back to the project assignment.
